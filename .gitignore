@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+contracts/lib/
+
+# Builds and generated artifacts
+dist/
+**/dist/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Logs
+*.log
+logs/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Local archives
+*.zip
